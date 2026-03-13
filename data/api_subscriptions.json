@@ -1,0 +1,4 @@
+[
+    {"CustomerID": 1, "PlanName": "Basic", "Amount": 10, "BillingCycle": "Monthly"},
+    {"CustomerID": 2, "PlanName": "Pro", "Amount": 25, "BillingCycle": "Monthly"}
+]

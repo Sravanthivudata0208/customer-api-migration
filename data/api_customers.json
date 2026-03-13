@@ -1,0 +1,4 @@
+[
+    {"CustomerID": 1, "Name": "John Doe", "Email": "john@example.com"},
+    {"CustomerID": 2, "Name": "Jane Smith", "Email": "jane@example.com"}
+]
